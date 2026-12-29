@@ -11,12 +11,12 @@ In theory, if a mechanism automatically propagated changes to every dependent lo
 
 This problem sits close to Functional Reactive Programming (FRP), where the language declares variables and dependencies (e.g., `A := B + C`), and the runtime maintains consistency (in the example, by updating `A` whenever `B` or `C` changes).
 
-Since code is also data, it is worth asking what happens when we apply this paradigm to code itself—and whether a principled approach here could relax some of the long-standing constraints around DRY.
+Since code is also data, applying this paradigm to code itself could remove the core rationale behind DRY—and potentially eliminate all the guidance built on top of it.
 
-Following my research on reactive models (RIVar, presented at Onward! 2026), this is one of the open questions I am thinking about right now: what would a development environment look like if it maintained consistency and dependencies automatically, moving beyond the familiar "DRY Dogma"?
+Following my research on reactive models (RIVar, presented at Onward! 2026), this is one of the open questions I find worth raising: is it actually possible to maintain consistency and dependencies across code automatically, moving beyond what I think of as the *DRY Dogma*?
 
 ---
 
 **Related Work & Further Context**
-* Research note on reactive runtimes as error-correcting protocols: [`rivkaaltshuler/dry-dogma`](https://github.com/rivkaaltshuler/dry-dogma)
+* Research note on reactive runtimes as error-correcting protocols: [`rivkaaltshuler/dry-dogma`](https://github.com/RivkaAltshuler/dry-dogma)
 * *Escaping the DAG Dogma: Toward Modular Reactive Architectures* (Onward! 2026): [ACM Digital Library](https://doi.org/10.1145/3840586.3843206)
