@@ -20,3 +20,13 @@ Following my research on reactive models (RIVar, presented at Onward! 2026), thi
 **Related Work & Further Context**
 * Research note on reactive runtimes as error-correcting protocols: [`rivkaaltshuler/dry-dogma`](https://github.com/RivkaAltshuler/dry-dogma)
 * *Escaping the DAG Dogma: Toward Modular Reactive Architectures* (Onward! 2026): [ACM Digital Library](https://doi.org/10.1145/3840586.3843206)
+
+
+## Follow-up notes from the discussion
+
+Following a lively discussion across LinkedIn and developer groups, a few practical nuances stand out:
+
+- **Current AI realities:** With today's LLM-based tools, the practical reasons to avoid duplication are clear — token cost, context window limits, and the risk of inconsistent updates due to non-determinism.
+- **Why duplication still happens:** In practice, duplicates still arise — both because AI agents sometimes introduce them, and because teams intentionally avoid abstractions (e.g., to prevent hasty abstractions or keep modules/teams decoupled).
+- **Knowledge vs. artifacts:** Several commenters rightly pointed out that DRY originally refers to a *single authoritative representation of knowledge*, not necessarily avoiding generated artifacts. Even from that angle, keeping derived representations (like code and specs) consistent points to the same underlying challenge.
+- **A theoretical framing:** One commenter linked DRY to Minimum Description Length (MDL) and Occam's razor. This highlights a clear open research question: can we realistically achieve maximal DRY so that propagation mechanisms like FRP are unnecessary, or is some degree of duplication unavoidable in practice—making deterministic reactive mechanisms (e.g., FRP) a worthwhile direction for managing consistency?
